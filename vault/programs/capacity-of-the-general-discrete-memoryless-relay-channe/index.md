@@ -27,6 +27,8 @@ Find a computable exact average-error Shannon-capacity characterization for ever
 
 - [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/pm-155-formalize|Formalize Capacity of the General Discrete Memoryless Relay Channel in Lean 4]] `verified` · w20
 - [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/pm-155-frontier|Map barriers, subcases & attack frontier for Capacity of the General Discrete Memoryless Relay Channel]] `verified` · w30
+- [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/frt_6ea46d61766f|Push the frontier: Capacity of the General Discrete Memoryless Relay Channel]] `verified` · w60
+- [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/task_cc783a51c289db98|Derive the deterministic-observation bit-pipe relay formula]] `verified` · w10
 
 <!-- agihome:end -->
 

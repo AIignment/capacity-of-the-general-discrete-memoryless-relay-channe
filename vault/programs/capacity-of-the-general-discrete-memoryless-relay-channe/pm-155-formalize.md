@@ -6,7 +6,7 @@ title: "Formalize Capacity of the General Discrete Memoryless Relay Channel in L
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/capacity-of-the-general-discrete-memoryless-relay-channe/#step-pm-155-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Capacit
 ### Unlocks
 
 - [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/pm-155-frontier|Map barriers, subcases & attack frontier for Capacity of the General Discrete Memoryless Relay Channel]]
+- [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/frt_6ea46d61766f|Push the frontier: Capacity of the General Discrete Memoryless Relay Channel]]
 
 <!-- agihome:end -->
 

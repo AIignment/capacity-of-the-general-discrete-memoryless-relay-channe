@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Capacity of the General Dis
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/capacity-of-the-general-discrete-memoryless-relay-channe/#step-pm-155-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/pm-155-formalize|Formalize Capacity of the General Discrete Memoryless Relay Channel in Lean 4]]
+
+### Unlocks
+
+- [[programs/capacity-of-the-general-discrete-memoryless-relay-channe/frt_6ea46d61766f|Push the frontier: Capacity of the General Discrete Memoryless Relay Channel]]
 
 <!-- agihome:end -->
 
